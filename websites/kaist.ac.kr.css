@@ -1,0 +1,26 @@
+/* transparency */
+html,
+body {
+  background: transparent !important;
+}
+
+/* main surfaces */
+main,
+section,
+article,
+header,
+footer,
+.container,
+.content,
+.card,
+#content {
+  background: rgba(20, 20, 20, 0.35) !important;
+  backdrop-filter: blur(18px) !important;
+  -webkit-backdrop-filter: blur(18px) !important;
+  border-radius: 16px !important;
+}
+
+/* text readability */
+body {
+  color: rgba(255, 255, 255, 0.92) !important;
+}

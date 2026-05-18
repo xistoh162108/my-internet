@@ -1704,6 +1704,11 @@
       "kagi-hidden": ".search-footer, .search-header, .ads-container, .sponsored-links {\n  display: none !important;\n}",
       "kagi-no-footer": "footer {\n  display: none !important;\n}"
     },
+    "kaist.ac.kr.css": {
+      "transparency": "html, body {\n  background: transparent !important;\n}",
+      "main surfaces": "main, section, article, header, footer, .container, .content, .card, #content {\n  background: rgba(20, 20, 20, 0.35) !important;\n  backdrop-filter: blur(18px) !important;\n  -webkit-backdrop-filter: blur(18px) !important;\n  border-radius: 16px !important;\n}",
+      "text readability": "body {\n  color: rgba(255, 255, 255, 0.92) !important;\n}"
+    },
     "karabiner-elements.pqrs.org.css": {
       "kbn-transparency": "html, body, nav, header, footer, section, main, .container, .wrapper, .content, .sidebar, .menu, .navbar, [class*=\"docusaurus\"], [class*=\"theme-doc\"], [class*=\"navbar\"], .theme-doc-sidebar-container, .theme-doc-sidebar-menu, .theme-doc-markdown, .main-wrapper {\n  background-color: transparent !important;\n  background: none !important;\n  border: none !important;\n  box-shadow: none !important;\n  transition:\n    background-color 0.5s ease-in-out,\n    background 0.5s ease-in-out,\n    border 0.5s ease-in-out,\n    box-shadow 0.5s ease-in-out !important;\n}",
       "kbn-darkreader": ":root {\n  --darkreader-background-ffffff: transparent !important;\n}",
